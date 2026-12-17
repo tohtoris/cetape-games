@@ -20,9 +20,10 @@ Jos mahdollista niin valitse/päätä ajoissa (hyvissä ajoin ennen kun pelit al
 
 Cetape-laneilla pelataan ensisijaisesti pelejä, jotka eivät vaadi kirjautumista tai erillisiä tunnuksia. Tästä voidaan poiketa erikseen sovittaessa. Tavoitteena on, että normaalisti vähän pelaavat pääsevät helposti mukaan. 
 
-Voip-keskusteluissa käytetään **Discord**-palvelua, johon sinun tulee rekisteröindä oma tunnus ja liittyä kanavalle. Linkki Discordin Cetape-kanavalle löytyy Lani-kutsuista. Discordia voi käyttää selaimella tai erillisellä sovelluksella.
 
-Vara-Voipina on käytetty **Mumblea**.
+Voip-keskusteluissa käytetään **Mumblea**. Mumble-palvelimen osoitteen, salasanan sekä lyhyen Mumblen käyttöönotto-ohjeen saat Cetape-keskustelukanavilta.
+
+Vara-voipina käytettäneen **Discord**-palvelua, johon sinun tulee rekisteröidä oma tunnus ja liittyä kanavalle. Linkki Discordin Cetape-kanavalle löytyy Lani-kutsuista. Discordia voi käyttää selaimella tai erillisellä sovelluksella.
 
 Testaa Laneilla pelattavaa peliä etukäteen, selvitä pääkontrollit, pikanäppäimet. Vinkkejä löydät täältä tai kysymällä.
 
@@ -43,6 +44,10 @@ cd cetape-games
 make
 sudo puavo-pkg install peli.tar.gz
 ```
+
+#### puavo-kone tai muu Linux-kone
+
+Suoraan ajettavat AppImaget (näiden pitäisi olla aika suoraviivaisia ja helppokäyttöisiä, linkit saat chätti-kanavilta)
 
 ## OpenArena Truecombat
 
@@ -133,8 +138,8 @@ Oletuksina käytettävät kontrollit ovat (nämä tietysti voit muokata mieleise
 
 #### Oma Puavo-kone
 Helpoin tapa on, että 
-1. haet pelipaketin chätti-kanavilla saatavista linkeistä
-2. purat paketin kotikansioon
+1. haet AppImagen chätti-kanavilla saatavista linkeistä
+2. kopioit AppImagen kotikansioosi
 3. käynnistät pelin kotikansiostasi 
 
 #### Oma koti-linux-kone
@@ -145,7 +150,11 @@ sudo dpkg --add-architecture i386
 sudo apt update
 sudo apt install libasound2-plugins libdrm2:i386 libexpat1:i386 libglu1-mesa:i386 libgl1:i386 libsdl2-2.0-0:i386 libxext6:i386
 ```
-Lataa pelin **32-bittinen** (i386) versio osoitteesta [ETLegacy.com](https://www.etlegacy.com/download) tai puavo-pkg-asennuksella (ohje ylempänä)
+Hanki itsellesi pelin **32-bittinen** (i386) versio jostain näistä lähteistä:
+ - Lataamalla osoitteesta [ETLegacy.com](https://www.etlegacy.com/download)
+ - puavo-pkg-asennuksella (ohje ylempänä, ei suositella)
+ - Suoraan ajettava AppImage (vaatii silti nuo yllämainitut lisäpaketit asennetuksi. AppImage-latauslinkin saat chätti-kanavilta)
+
 
 ### FAQ / Hyvä tietää
 
@@ -185,7 +194,7 @@ Oletuksina käytettävät kontrollit ovat (nämä tietysti voit muokata mieleise
 
 | **Tapahtuma**                                            | **Kontrolli**             | **Huomioita**                                                |
 |----------------------------------------------------------|------------------------   |--------------------------------------------------------------|
-| Valitse tiimi, hahmo, aseet jne.                         | L                         | Toimii missä vaan, tulee voimaan kun "synnyt uudelleen"      |
+| Valitse tiimi, hahmo, aseet jne.                         | L                         | Toimii missä vaan, muutokset tulee voimaan kun "synnyt uudelleen"      |
 | Liikkuminen                                              | WASD                      |                                                              |
 | Katseen liikutus                                         | Hiiri                     |                                                              |
 | Kurkkaa nurkan taakse                                    | Q & E                     |                                                              |
